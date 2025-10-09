@@ -26,7 +26,7 @@ _A page where users can select a cause and donate._
 _Administrator page._
 
 ![Yayasan Dashboard](images/dashboard-yayasan.png)  
-_Administrator page._
+_Yayasan page._
 
 ## ⚙️ **Technologies Used**
 
