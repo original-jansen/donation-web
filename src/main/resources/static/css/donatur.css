@@ -1,0 +1,291 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    height: 80px;
+    width: 100%; 
+    display: flex;
+}
+
+.navbar .navbar-brand {
+    color: black;
+    font-size: 30px; 
+    padding-left: 35px;
+    width: 400px;
+}
+
+.navbar .navbar-brand h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.navbar .navbar-brand h2 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.navbar .navbar-brand img {
+    margin-top: 5px;
+}
+
+.navbar .navbar-isi {
+    float: right; 
+    text-align: center;
+    color: black;
+}
+
+.navbar .navbar-isi .nav-link {
+    color: black;
+}
+
+.navbar .navbar-isi .active {
+    color: black;
+}
+
+.navbar .navbar-isi :hover {
+    float: right;
+    text-align: center; 
+    color: royalblue;
+    text-decoration: none;
+}
+
+.navbar .navbar-isi .btn {
+    width: 80px;
+}
+
+.navbar .navbar-isi .btn a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbar .navbar-isi .btn :hover {
+    text-decoration: none;
+    color: white;
+    padding-right: 4px;
+    transition: color 0.75s;
+}
+
+.images {
+    width: 100vw;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+/* Carousel Specific Styling */
+.images .carousel-caption {
+    color: rgb(255, 255, 255);
+    z-index: 1;
+    margin-right: 2000px;
+    width: 700px;
+    text-align: left;
+    top: 30%;
+}
+
+.images .carousel-caption h1 {
+    color: white;
+    text-align: left;
+    font-size: 50px;
+}
+
+.images .carousel-caption p {
+    color: white;
+    text-align: left;
+}
+
+.card-body {
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+}
+
+.campaign :hover {
+    transform: scale(1.02); 
+    transition: transform 0.75s;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: rgb(0, 0, 60);
+    color: white;
+    font-size: 20px;
+    padding-top: 25px;
+}
+
+footer .container {
+    text-align: center;
+}
+
+footer .row {
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+footer .isi2 {
+    font-size: 15px;
+    padding-left: 0;
+    margin-top: 20px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+footer .isi2 a {
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+footer .icons {
+    margin-top: 20px;
+}
+
+.isi2 .icons svg {
+    background-color: transparent;
+}
+
+.isi2 .icons svg:hover {
+    background-color: white; 
+    color: darkturquoise; 
+    transition: background-color 0.5s, 
+    color 0.5s;
+}
+
+.story-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+    gap: 20px;
+}
+
+.story-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 350px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.story-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.story-content {
+    padding: 15px;
+    text-align: left;
+}
+
+.story-content h2 {
+    font-size: 1.5rem;
+    color: #000000;
+    margin: 0 0 10px;
+}
+
+.story-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+.tombol .btn-1 {background-color: rgb(0, 60, 255);
+    padding: 10px;
+    width: 150px;
+    border-radius: 0%;
+    border: none;
+}
+
+.data .col {
+    text-align: left;
+}
+.data h1 {
+    font-size: 30px;
+}
+
+.data .isi {
+    width: 500px;
+}
+
+.story h2 {
+    text-align: center;
+}
+
+.campaign-table {
+    margin-top: 30px;
+}
+
+.campaign-table table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.campaign-table th, .campaign-table td {
+    text-align: center;
+    padding: 15px;
+}
+
+.campaign-table tr:hover {
+    background-color: #f4f6f9;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+/* Styling untuk header tabel */
+th {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 1.1rem;
+}
+
+/* Styling untuk baris tabel */
+td {
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 1rem;
+    border-bottom: 1px solid #f1f1f1;
+
+}
+
+/* Styling untuk baris yang dihover */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Gaya untuk baris pertama (header) */
+th {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+}
